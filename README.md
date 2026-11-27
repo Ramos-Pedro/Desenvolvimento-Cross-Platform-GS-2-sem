@@ -12,7 +12,7 @@ Esta é a versão em Flutter do app que o grupo também desenvolveu em Kotlin (J
 |----|---------------|---------------|
 | 559513 | Pedro Ribeiro Ramos | https://youtu.be/yR_wishVWz4 |
 | 560032 | Thiago Cardoso Mendes Machado | https://youtu.be/yR_wishVWz4 |
-| 558527 | Ana Julia Reis |https://youtu.be |
+| 558527 | Anna Julia Reis |https://youtu.be/kSOQp5iG4jM |
 
 ## Tema da Global Solution
 
